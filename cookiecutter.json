@@ -1,0 +1,7 @@
+{
+"project_name": "My FastAPI Project",
+"project_slug": "{{ cookiecutter.project_name.lower().replace(' ', '_') }}",
+"description": "FastAPI boilerplate with JWT auth and Postgres (Docker)",
+"author_name": "Your Name",
+"python_version": "3.11"
+}
